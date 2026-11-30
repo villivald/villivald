@@ -5,8 +5,9 @@
 - ⚡️ [Website](https://villivald.com/)
 - 🔥 [Blog](https://create-react-app.com/)
 - 🚲 Side projects:
-    - [cyclist.fi](https://github.com/villivald/cyclist.fi) - Your essential Finnish cycling database - discover more at [CYCLIST.FI](https://www.cyclist.fi/)
-    - [koripallopaikat.com](https://github.com/villivald/koripallopaikat) - A curated collection of public basketball courts in the Helsinki Metropolitan Area
+    - [wishlist.fi](https://github.com/villivald/wishlist.fi) - A web application for creating and sharing wishlists. Create your own at [WISHLIST.FI](https://www.wishlist.fi/).
+    - [cyclist.fi](https://github.com/villivald/cyclist.fi) - Your essential cycling database. Explore more at [CYCLIST.FI](https://www.cyclist.fi/).
+    - [koripallopaikat.com](https://github.com/villivald/koripallopaikat) - A curated collection of public basketball courts in the Helsinki metropolitan area.
 
 ![Anurag's github stats](https://stats-rust-three.vercel.app/api?username=villivald&show_icons=true&theme=dracula&hide_rank=true&hide_title=true) 
 ![Top Langs](https://stats-rust-three.vercel.app/api/top-langs/?username=villivald&layout=compact&theme=dracula)
